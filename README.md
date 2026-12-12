@@ -50,25 +50,29 @@ Making Doom speak; I had to literally google the properties out to learn then I 
 
 **SCREEENSHOTSSSSSSSSSSSS**
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2cc265cc-ee1a-4aee-8a03-3f19c006a2fd" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/59104a9e-2e80-4559-9895-f23dc0aeb70a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/678b0f1c-fe87-47d5-b40f-0823281800f3" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4fa18ebc-37b6-4f78-835b-5e11e8edec53" />
 
-Try clicking on DANTE, hehe..
-
-<img width="1920" height="1080" alt="image" src="" />
-
-<img width="1920" height="1080" alt="image" src="" />
-
-<img width="1920" height="1080" alt="image" src="" />
 
 
 **TECH STACK**
 I used:
 
-HTML
-
+HTML with a bit of inbuilt javascript 
 
 CSS (Vanilla)
+
+
+AI Usage: AI is only used for learning about designing features and javascript function like the audio, rest of the things are purely made with self-learning from practical work and learning from videos.
+
+
+Disclaimer: ProjectDoom is a non-commercial, fan-made tribute project created for educational and entertainment purposes only. It is completely unaffiliated with, unendorsed by, and not officially connected to Marvel Studios, The Walt Disney Company, or the producers and creators of Avengers: Doomsday. All characters, names, and related trademarks belong to their respective owners.
 
 JavaScript (in-built in HTML with <script> tag)
 
 And a patient mind....
+
+
+Edit: This project has been converted from Chinsuine to ProjectDoom. Layout and features are all same compared to the prev work, only the content had been replaced.
+No Double Dipping has been done (To the reviewer/s : If you feel that it's a double dip because it was submitted to ysws/es like 3am and Embassy, then it isn't because it got rejected there for poor readme write up and nothing else, everything else is fine and technically it's a fresh project)
