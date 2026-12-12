@@ -59,20 +59,24 @@ Making Doom speak; I had to literally google the properties out to learn then I 
 **TECH STACK**
 I used:
 
-HTML with a bit of inbuilt javascript 
+HTML 
 
 CSS (Vanilla)
 
+JavaScript (in-built in HTML with <script> tag)
+
+And a patient mind....
 
 AI Usage: AI is only used for learning about designing features and javascript function like the audio, rest of the things are purely made with self-learning from practical work and learning from videos.
 
 
 Disclaimer: ProjectDoom is a non-commercial, fan-made tribute project created for educational and entertainment purposes only. It is completely unaffiliated with, unendorsed by, and not officially connected to Marvel Studios, The Walt Disney Company, or the producers and creators of Avengers: Doomsday. All characters, names, and related trademarks belong to their respective owners.
 
-JavaScript (in-built in HTML with <script> tag)
-
-And a patient mind....
-
-
-Edit: This project has been converted from Chinsuine to ProjectDoom. Layout and features are all same compared to the prev work, only the content had been replaced.
+Edit: This project has been converted from BobaPedia to Chinsuine to ProjectDoom. Layout and features are all same compared to the prev work, only the content had been replaced.
 No Double Dipping has been done (To the reviewer/s : If you feel that it's a double dip because it was submitted to ysws/es like 3am and Embassy, then it isn't because it got rejected there for poor readme write up and nothing else, everything else is fine and technically it's a fresh project)
+
+Total hours - 9.8hrs
+
+Note to the reviewer:
+
+I had submitted it initially for Boba Bash where I made it for around 5 hrs, but boba bash wasn't a ysws and so I believe that I should be awarded according to my 9+ hrs of work becoz this can't be a double dip and yea if it doesn't then I should be awarded for the extra hours I logged in to make the web better which is about 4+ hrs (9+hrs - 5 hrs), and to be noted, the extra hours logged in for the project aren't submitted and approved to any other ysws.
