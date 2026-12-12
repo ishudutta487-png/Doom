@@ -1,43 +1,34 @@
-**Hi** there, Myself Ishaaaaaaaan! 
-This is a Chinese themed cuisine based restaurant which I made very long ago, I made the website with the idea about making something with combination of a food catalog and a Wikipedia.
+Hi there, Myself Ishaaaaaaaan! This is an Avengers: Doomsday / Doctor Doom themed website which I made, I made the website with the idea about making something with combination of a lore catalog and a Wikipedia.
 
-So yeah, I named it Chinsuine!!! Hehe, the name sounds cool to me. An acronym made for a Chinese Cuisine? Yeah exactly! Also the term is invented by me haha.
-Maybe it's a simple web for y'all but to me it seems really special guyss, if you wanna improve, you are welcome to give suggestions about it.
+So yeah, I named it ProjectDoom!!! Hehe, the name sounds cool to me. A full dossier made for Doctor Doom and Doomsday? Yeah exactly! Also the concept is put together by me haha. Maybe it's a simple web for y'all but to me it seems really special guyss, if you wanna improve, you are welcome to give suggestions about it.
 
 What is it all about?
 
-Uhhhh actually I started with the brief information about the chinese dishes in a few sentences.
+Uhhhh actually I started with the brief information about Doctor Doom and multiversal incursion physics in a few sentences.
 
-Then it moves on to a hotness and spiciness level of dishes by percentages, which I call the **Sichuan Mala Scoville Scale** 
-Like the Sichuan Peppercorn mentioned there with a 100%.
+Then it moves on to a threat and collapse level of multiversal anomalies by percentages, which I call the Multiversal Incursion Threat Scale Like God Emperor Doom reshaping Battleworld mentioned there with a 100%.
 
-Next, then I came to the taxonomy of a usual superb chinese cuisine (cuz gng gotta know what really lies in that chinese blissful dish.
+Next, then I came to the taxonomy of Doom's usual superb Latverian arsenal (cuz gng gotta know what really powers that titanium armor).
 
-Then I came up with a starter's pack with my favourite 4 dishes mentioning an optimal order for each serve.
+Then I came up with a Doomsday starter's pack with my favourite 4 lore essentials mentioning an optimal prep for opening night.
 
-I talked about tips on having a chinsuine like a well-behaved/gentle person.
+I talked about tips on surviving an audience with Doom like a well-behaved/gentle person.
 
-A Psychological analysis on their food choices.
+A Psychological analysis on their favorite Avenger and survival odds.
 
 AND LASTTTTTTTTTTTTLYYYYYYY..............
 
-**How Chinese Takeout Can Be Made Better?**
+How Avengers Tactics Can Be Made Better?
 
-I laid emphasis on improving food takeaway and delivery by sharing some ideas with some engineering thoughts.
+I laid emphasis on improving superhero defense and countermeasures by sharing some ideas with some tactical thoughts.
 
+That's all what PROJECTDOOM COVERS UPPPPPPPPPPP.
 
-
-That's all what CHINSUINE COVERS UPPPPPPPPPPP.
-
-
-
-
-
-**My Struggles/Learnings** (Aka what I'm proud to get over that problem)
+My Struggles/Learnings (Aka what I'm proud to get over that problem)
 
 Learning CSS
 
-How to CSS File with the HTML File
+How to link CSS File with the HTML File
 
 Aligning text and Pictures
 
@@ -49,7 +40,35 @@ Misalignment of text
 
 Adding of Fonts.
 
+Adding Glowing effect to the Title "ProjectDoom" !
+
+Adding 2 stickers; Doctor Doom and a Doombot
+
+Making Doom speak; I had to literally google the properties out to learn then I got to know it's all JavaScript T_T....
 
 
-Some screenshots:
 
+**SCREEENSHOTSSSSSSSSSSSS**
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2cc265cc-ee1a-4aee-8a03-3f19c006a2fd" />
+
+Try clicking on DANTE, hehe..
+
+<img width="1920" height="1080" alt="image" src="" />
+
+<img width="1920" height="1080" alt="image" src="" />
+
+<img width="1920" height="1080" alt="image" src="" />
+
+
+**TECH STACK**
+I used:
+
+HTML
+
+
+CSS (Vanilla)
+
+JavaScript (in-built in HTML with <script> tag)
+
+And a patient mind....
