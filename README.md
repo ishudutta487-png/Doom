@@ -73,10 +73,6 @@ AI Usage: AI is only used for learning about designing features and javascript f
 Disclaimer: ProjectDoom is a non-commercial, fan-made tribute project created for educational and entertainment purposes only. It is completely unaffiliated with, unendorsed by, and not officially connected to Marvel Studios, The Walt Disney Company, or the producers and creators of Avengers: Doomsday. All characters, names, and related trademarks belong to their respective owners.
 
 Edit: This project has been converted from BobaPedia to Chinsuine to ProjectDoom. Layout and features are all same compared to the prev work, only the content had been replaced with more added features.
-No Double Dipping has been done.
+No Double Dipping has been done (Extra 4 hours given as updates).
 
 Total hours - 9.8hrs
-
-Note to the reviewer:
-
-I had submitted it initially for Boba Bash where I made it for around 5 hrs, but boba bash wasn't a ysws and so I believe that I should be awarded according to my 9+ hrs of work becoz this can't be a double dip and yea if it doesn't then I should be awarded for the extra hours I logged in to make the web better which is about 4+ hrs (9+hrs - 5 hrs), and to be noted, the extra hours logged in for the project aren't submitted and approved to any other ysws.
