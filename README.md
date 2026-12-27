@@ -71,8 +71,3 @@ AI Usage: AI is only used for learning about designing features and javascript f
 
 
 Disclaimer: ProjectDoom is a non-commercial, fan-made tribute project created for educational and entertainment purposes only. It is completely unaffiliated with, unendorsed by, and not officially connected to Marvel Studios, The Walt Disney Company, or the producers and creators of Avengers: Doomsday. All characters, names, and related trademarks belong to their respective owners.
-
-Edit: This project has been converted from BobaPedia to Chinsuine to ProjectDoom. Layout and features are all same compared to the prev work, only the content had been replaced with more added features.
-No Double Dipping has been done (Extra 4 hours given as updates).
-
-Total hours - 9.8hrs
